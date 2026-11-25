@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kingworks-dev.github.io/peoria-gutter-guide/sitemap.xml
